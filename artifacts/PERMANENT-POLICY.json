@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "policy": "MonoCreate permanent everlasting-food exclusion",
+  "items": [
+    "artifacts:everlasting_beef",
+    "artifacts:eternal_steak"
+  ],
+  "blocked_sources": ["loot", "mob_drops", "recipes", "trades", "barter", "custom_rewards"],
+  "disable_existing_item_use": true,
+  "confiscate_existing_stacks": false,
+  "remove_registered_items": false,
+  "integration_tag": "monocreate:permanently_excluded",
+  "tag_is_not_a_universal_ban_mechanism": true,
+  "preserve_during_temporary_gate_migration": true
+}

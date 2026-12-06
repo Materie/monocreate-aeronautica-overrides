@@ -1,0 +1,39 @@
+MonoCreate Create Food Compatibility 1.0.0 - GPLv3
+
+This datapack contains a modified recipe from Create: Food 3.0.0.
+Upstream author credit as supplied: average_anime.
+Project: https://github.com/AverageAnime/create-food-multiloader
+Release: https://modrinth.com/mod/create-food/version/uaxLGKon
+Source snapshot: b99ef55d32fdad5cfc1e6b8de5ceb8d65ccf92fd
+Exact release/source/license evidence and hashes are in UPSTREAM.json in the
+accompanying source archive.
+
+Modified by MonoCreate pack maintenance, with AI assistance, on 2026-11-22:
+- In the heated Rustic Delight syrup-cookie compacting recipe, use the installed
+  c:cane_syrup_bottle tag rather than an alternative that directly references
+  the optional hearthandharvest:syrup_bottle item.
+- Reformat the JSON for editing. Other ingredients, heat, yield and both sets
+  of mod/config conditions are retained.
+
+The modified datapack and its accompanying local build/test scripts are released
+under the GNU General Public License, version 3 (GPL-3.0-only). No additional
+restrictions are imposed. See COPYING for the complete license and warranty
+disclaimer. Existing upstream notices are retained; no project-specific upstream
+copyright year/holder line was supplied in the inspected recipe. The Free Software
+Foundation copyright line in COPYING belongs to the license document itself.
+
+This work is distributed WITHOUT ANY WARRANTY; without even the implied warranty
+of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. You may redistribute and
+modify it under GPLv3. This is an unofficial compatibility fix, not an endorsed
+Create: Food release. No upstream JAR, textures or Java classes are bundled.
+
+The datapack includes its actual editable recipe JSON; it is not compiled or
+obfuscated. The matching -source.zip includes that JSON, pack metadata, COPYING,
+this notice, provenance, build/test scripts and installation/build instructions.
+When publishing, offer that source archive alongside the matching datapack from
+the same release page with equivalent no-charge access. Keep sources available
+as required by the GPL; merely linking the upstream repository is not a
+substitute for providing your modified source and applicable build tooling.
+
+This GPL notice does not relicense separate independent mods or the whole pack.
+The independent MIT pack-compat helper does not bundle this recipe or GPL code.

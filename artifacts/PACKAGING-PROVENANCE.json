@@ -1,0 +1,15 @@
+{
+  "authorship": "Original local Materie packaging/text with AI assistance",
+  "canonical_stem": "monocreate-aeronautica-artifacts-controls-1.0.0",
+  "canonical_title": "MonoCreate Aeronautica Artifacts Controls",
+  "date": "2026-11-30",
+  "installed": false,
+  "license_scope": "Existing local LICENSE scope; retained file-specific upstream notices control",
+  "parent_archives": {
+    "monocreate-artifacts-controls-1.0.0-source.zip": "7414ed132f2f35f6737a9ac145644ebe1090d0c014208f933242de0ed3878040",
+    "monocreate-artifacts-controls-1.0.0.zip": "4f0fd48bae5aa4bf6e462f0e6e50e6038bcfe576350e976eb7dbf0d2445f7856"
+  },
+  "published": false,
+  "runtime_acceptance": "NOT TESTED ON THESE BYTES",
+  "scope": "Packaging/display/source curation only; not a gameplay or dependency change"
+}

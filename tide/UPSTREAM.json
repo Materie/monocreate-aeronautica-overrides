@@ -1,0 +1,22 @@
+{
+  "project": "Tide 2",
+  "release": "2.1.1",
+  "release_id": "1ki6UyqV",
+  "release_url": "https://modrinth.com/mod/tide/version/1ki6UyqV",
+  "author_credit_as_supplied": "Lightning64",
+  "license_declaration": "MPL-2.0",
+  "jar_filename": "tide-neoforge-1.21.1-2.1.1.jar",
+  "jar_sha256": "f7c4592c593901cf14de8fc24e9252fd1a959e6559964ce128bc8e2c8660c8ca",
+  "source_commit": "876b95f31328f4e698d5150f7d840ab033d1b06d",
+  "source_url": "https://github.com/Lightning-64/Tide-2/tree/876b95f31328f4e698d5150f7d840ab033d1b06d",
+  "license_url": "https://github.com/Lightning-64/Tide-2/blob/876b95f31328f4e698d5150f7d840ab033d1b06d/LICENSE.txt",
+  "license_sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+  "source_evidence": "build.gradle.kts declares modVersion 2.1.1 and modLicense MPL-2.0; all five reviewed original resources match src/generated-1.21.1/resources/ byte-for-byte.",
+  "original_resource_sha256": {
+    "data/tide/loot_table/gameplay/fishing/bonus_gold.json": "df1d1e1ab6929c3123c6f13f8af7a1c980f847f3d73b0529ed441c618b2fa508",
+    "data/tide/loot_table/gameplay/fishing/bonus_village.json": "3e637181e0ca4d15797eefebb2d67653104306c884645eb42ef41d12f8353e39",
+    "assets/tide/lang/en_us.json": "823a63562e2613dcaf2f44d8b0200a677f9dae74475be859e0310ddd570a00fe",
+    "data/tide/recipe/enchanted_pocket_watch.json": "136c12dc1065911c0d7076ce1255aa9c582f37c1115e5caee1504eaf7bcef1c2",
+    "data/tide/tags/block/chasm_eel_can_eat.json": "6948279d2a8c57c2033996a56afb1cdf5f9bb08e54b48449834d25aa11b56b8f"
+  }
+}

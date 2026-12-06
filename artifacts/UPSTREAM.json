@@ -1,0 +1,17 @@
+{
+  "project": "Artifacts",
+  "release": "13.2.5",
+  "release_id": "lMfuK0o7",
+  "release_url": "https://modrinth.com/mod/artifacts/version/lMfuK0o7",
+  "author_credit_as_supplied": "ochotonida",
+  "jar_filename": "artifacts-neoforge-13.2.5.jar",
+  "jar_sha256": "e36a929420a0a616abdb28f5bbbdb866a426aa3bb78d1b39bc1183927c101ce6",
+  "license_declaration": "MIT",
+  "source_commit": "7cf7dc42e322e13f096eea16cee17a4b400b75f7",
+  "source_version_evidence": "gradle.properties declares mod_version=13.2.5",
+  "source_url": "https://github.com/ochotonida/artifacts/tree/7cf7dc42e322e13f096eea16cee17a4b400b75f7",
+  "license_url": "https://github.com/ochotonida/artifacts/blob/7cf7dc42e322e13f096eea16cee17a4b400b75f7/LICENSE.txt",
+  "license_sha256": "30f99d538a2b9fba1b2272aa0c1566c26d1e403cb59a859bd7ddec51df368ff8",
+  "license_notice_note": "Retain the supplied 2019-2021 copyright line, including its missing holder name; do not invent or replace it. The author credit is recorded separately.",
+  "resource_evidence": "All 46 installed item loot tables matched the pinned source snapshot as parsed JSON in the read-only review."
+}

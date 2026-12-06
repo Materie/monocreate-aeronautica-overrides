@@ -1,0 +1,13 @@
+MonoCreate Artifacts Controls 1.0.0 — curated 2026-11-24
+
+Artifacts 13.2.5 by ochotonida: fourteen MIT-derived non-food item tables
+retain their existing 0.001 main-pool gate. Full supplied upstream MIT notice
+is in licenses/Artifacts-LICENSE.txt, including its blank-holder copyright line.
+UPSTREAM.json gives exact version/source/hash and official links. No endorsement.
+Thirty-two empty tables, three permanent cooking stubs and the two-item replacing
+exclusion tag are locally authored. Exact empty-beef overlap is deduplicated.
+The preferred editable JSON is supplied under src/ in matching source; no
+original mod JAR is required to build. Local tooling/docs/stubs use LICENSE;
+that license cannot replace the upstream notice for derived JSON.
+Permanent beef/steak controls must remain when temporary rarity policy relaxes.
+No whole configs, textures, models, upstream classes or dependency JARs are bundled.

@@ -1,0 +1,15 @@
+{
+  "format": "Operator checklist, NOT a config file, installer or editor",
+  "target_mod": "create_enchantment_industry",
+  "section": "kinetics.enchantments",
+  "required_values": {
+    "blazeEnchanterMaxLevelExtension": 0,
+    "blazeEnchanterMaxSuperEnchantLevel": 30,
+    "blazeForgerMaxLevelExtension": 0,
+    "ignoreEnchantmentCompatibility": false
+  },
+  "config_reference": "config/create_enchantment_industry-server.toml",
+  "new_world_seed_reference": "defaultconfigs/create_enchantment_industry-server.toml",
+  "preserve_unrelated_values_and_comments": true,
+  "effective_existing_world_serverconfig_must_be_verified": true
+}

@@ -1,0 +1,278 @@
+[
+  {
+    "path": "data/artifacts/loot_table/items/anglers_hat.json",
+    "operation": "upstream_main_pool_chance",
+    "upstream_sha256": "8a39539c3b6629d20d3625659ef9afd7ef946b320c254375af4a357ba9dfb800",
+    "output_sha256": "0db88480754cc42ebf0994bf84f626d28173211fd899767faf63caaecfb29dd7"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/antidote_vessel.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "820a2af65b1f1d5372b81f5d8c58dc3940fe80f14213b619f4f593df2c5207ef",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/aqua_dashers.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "50e062182669f23ea66f2b68f9c219e8d47b89113b0a592d1ba1bcc6ec80f4b9",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/bunny_hoppers.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "48a372ee26ea49971551ef164f1d7383b70c3b84687f0928fb27760f155e1c7c",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/charm_of_shrinking.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "beed2b355c5cf097d12b231a8776a2d41a581814c5149c2031021f42f1e2d357",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/charm_of_sinking.json",
+    "operation": "upstream_main_pool_chance",
+    "upstream_sha256": "7dae1ddc99f63187714d7597a2a6f235fd3988e1eb12312b75d0f8d50d2a344a",
+    "output_sha256": "35b7908eab26227876fe7885197e8756bbbf764ede55a0ee89e976d3b37bf2da"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/chorus_totem.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "e7919fa7ae7c659fbde98e3eefc02707b626b2adc015d80adb691a8967b7520e",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/cloud_in_a_bottle.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "d346cf4acb9a7fad4cfeea04618308dcccbf2fdb98ae38d20cd05907366438f1",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/cowboy_hat.json",
+    "operation": "upstream_main_pool_chance",
+    "upstream_sha256": "3b98340f8d33c4281e0e25a043173a73dfd447bbd65e570f288bd0050186a0f1",
+    "output_sha256": "9829545aad9769408cbcce1787277b77177303be2d1c809ae8fdce07f7367e36"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/cross_necklace.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "59ee9349039930ea59de82fdee17e9417973903f123909697884ee4d7569cae2",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/crystal_heart.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "512f581dceeed004ed685411ba9545b46a1c719a9a2cc038e0f870416a87e44f",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/digging_claws.json",
+    "operation": "upstream_main_pool_chance",
+    "upstream_sha256": "5a0dc76c41e7938f75d0e3fc35a6f3f79bbde2c34c1ae635dfd2b08032f080ed",
+    "output_sha256": "c24c977a7b707ed7e8372c1a50dd5dc84e6870f388d18b25e02cd962e2ec5fa0"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/drinking_hat.json",
+    "operation": "upstream_main_pool_chance",
+    "upstream_sha256": "5daae28823ee1eba3be055fda6e31831df98250024024fcac6d27398a10ec487",
+    "output_sha256": "5b6e292e30b73380e6be8adc83e8713dcb86b9c0942d9d2f5cd1de2a5c3f63ba"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/everlasting_beef.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "a73deda033048637574b96a9ff197290abb8d52b21c8f73149122e4310b132a3",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/feral_claws.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "306f125e997e1798c9b7e0e2cf07d15fd2d061b2ecd0d3d12661fbfb1a22b78a",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/fire_gauntlet.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "7ff00cf2fe42f7b5dae111d17d16f251f335f5778ade2258d07c6a4e0eed02e0",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/flame_pendant.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "1170eebf712a70dd538f76c07bd6ba518b51f4a697b90a24eca9461a551bf913",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/flippers.json",
+    "operation": "upstream_main_pool_chance",
+    "upstream_sha256": "020e1d0ec4d43ab43ba94beb5b88f998e631ae01f23f11e06a98b2492fd87d5e",
+    "output_sha256": "3a3d793e9320db7bec0094d77f244614f0591b2dedcdc5554d74c5b9d05b32ae"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/golden_hook.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "5613e6991458b22fc1c251771663a444b143b32391df534ece60f145435a3acf",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/helium_flamingo.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "3ecf8873b2951ec19a724a4b7d56b863312a7bd081bd7c7a8194b0fa9cf4c26b",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/kitty_slippers.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "40e493ab55b87a4540084644b913e538bc655c0112bb31c3230e26c9374bbee7",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/lucky_scarf.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "53055048ba4fde58a1dd72a0fe4b5093ce119025e0138c6ab3d9c50174e8396d",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/night_vision_goggles.json",
+    "operation": "upstream_main_pool_chance",
+    "upstream_sha256": "4d284819621f03be10f63479af8e3fa9849455a4f87237f6ea5caa6bb9a00c0d",
+    "output_sha256": "7ce23f2a7c26ffe868efa0cfc593dc20a6e93efc801b5139c1450fb48df68226"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/obsidian_skull.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "63e86326529f91bb9d7b6f2ed8787098b7eecab427d4f272b24e4e937cffd863",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/onion_ring.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "59f1bbdc99d459f6220770bb94679f6c9ca7b012e2ebeda957d8542174fdcba8",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/panic_necklace.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "c67ad4829b938023cef2d1f21fc4a697e7b88e41657fa8ef396ad76f924f47d1",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/pickaxe_heater.json",
+    "operation": "upstream_main_pool_chance",
+    "upstream_sha256": "e538d65f2780f6d5b822f58e3baa2a75d3789ddca81ffd5440bccf675a3441b4",
+    "output_sha256": "2bcb5c3beef16d1614253afa263777f7416204c14ab5e00dadb2115439247b26"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/pocket_piston.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "3f73a2dced6730875fc68d6cc5e7a78971ced31cd60851522147607703a7329f",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/power_glove.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "ca66a6b1f764504659c9390d73a5c97b4fce7b0551d0bd1631967ead6575a0cb",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/rooted_boots.json",
+    "operation": "upstream_main_pool_chance",
+    "upstream_sha256": "9df5fbca880b1220b60684fb029ba24be403ab9df7413751f01201c21212cff6",
+    "output_sha256": "a60bfa38c8b4c401dbe2682e03a9437b49eab271992139dfe848a89e7d98b49a"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/running_shoes.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "826eb89c0ff7a8b025ac5e109b512eb6d91c53ced634e8c418ebeda4325ede44",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/scarf_of_invisibility.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "22c9e2a14ad020e7bb41f47739c426ad07e12b50488327e9d4df06473eb9b92f",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/shock_pendant.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "a47a327ca2809604accc4f9ab18a9ec19c805ec6b121badb76e6a92e5903807f",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/snorkel.json",
+    "operation": "upstream_main_pool_chance",
+    "upstream_sha256": "da46e9da3e5d565998d5432a06fc63bb5f4ea5e456935b3f60fcaaf630c258ef",
+    "output_sha256": "76b71a72268b34d5bfa4a3a28cb63f319ecd32d40890b8fc3d44d4c6b353ea89"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/snowshoes.json",
+    "operation": "upstream_main_pool_chance",
+    "upstream_sha256": "d6e0b21cb7e678453ad4b9295f748807dcd4c5b6745e9e6ffbdc33fe34a8e9b5",
+    "output_sha256": "d0dfca82d0ff056d6de69c8dc97a06eff8c76fd387941f7062e8241beb0dcad9"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/steadfast_spikes.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "898419b614310284b0dff80975c7f4228ba2c148af5e84a40a485422796bfb91",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/strider_shoes.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "7afd5a6d4949050f9f15fc77695522e6465b561ca3adcc6ba5ccf9cb4dd84155",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/superstitious_hat.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "7da291a6f9107e693b1e3b538f00c08d1bc7734df3ed6aa08408670c63d9c29f",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/thorn_pendant.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "c12b1c4265042981d6fb445d6197ceb187f7686e161e97b05d4673d08fc4cc92",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/umbrella.json",
+    "operation": "upstream_main_pool_chance",
+    "upstream_sha256": "8353c77edf94d007973032eaccc67befbbb58bcba08891059a0bbc3252e51ccc",
+    "output_sha256": "6ddfe2d8e9b083c953a025852ed9e67162658bcd3cd0a97e76c93a145e843dfe"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/universal_attractor.json",
+    "operation": "upstream_main_pool_chance",
+    "upstream_sha256": "7af7259ded3316f6ccb6a2bf507fc5df743f58a443867b3f719a54fa90a14236",
+    "output_sha256": "d4c119e3b7de844652628d28a7d9796fbdd8993ac002a7c8bd0535aa0e0c3dea"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/vampiric_glove.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "5db070a32b07d5ede454ac12719523317ccfb548827554f6627e0c9578186c3b",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/villager_hat.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "8fed4dc52c0c85a8d650cf4a36135524380389603077e73469df27ab588b8717",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/warp_drive.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "f5e1c3d59ce6f1d3a6b141e073c1a9513981e75e2c46e2e9aead62edc7bb9f4e",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/whoopee_cushion.json",
+    "operation": "upstream_main_pool_chance",
+    "upstream_sha256": "d86f740b7502a4080551f6f6b8840b5c931c6af33124fe24689f6ec73c7cd97b",
+    "output_sha256": "560ae4325df3d2fc5af2a3b3511ecfc20c0968bf33328ea4aec95a097943421f"
+  },
+  {
+    "path": "data/artifacts/loot_table/items/withered_bracelet.json",
+    "operation": "authored_empty_table",
+    "upstream_sha256": "8c412fc3570878d3c31621506685c37b41e0c83805bf8692ae11476d5de2d0a6",
+    "output_sha256": "af73bfdbddd392cbfcf94acfc3638cdeb8cc8f69f70341727b8e174504a838d3"
+  }
+]

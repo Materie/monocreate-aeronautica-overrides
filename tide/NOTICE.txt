@@ -1,0 +1,50 @@
+MonoCreate Tide Compatibility 1.0.0 - staged licensing and provenance notice
+
+Upstream Tide 2.1.1 is by Lightning64 and declares MPL-2.0.
+https://modrinth.com/mod/tide/version/1ki6UyqV
+https://github.com/Lightning-64/Tide-2/tree/876b95f31328f4e698d5150f7d840ab033d1b06d
+Exact release/source/license evidence is in UPSTREAM.json. No project-specific
+copyright notice was supplied in the inspected original JSON resources; none
+has been invented or replaced with the local contributor credit.
+
+The three Tide-derived files identified by FILE-LICENSES.json, including local
+changes within those files, are distributed in Source Code Form under MPL-2.0:
+
+  This Source Code Form is subject to the terms of the Mozilla Public
+  License, v. 2.0. If a copy of the MPL was not distributed with this
+  file, You can obtain one at https://mozilla.org/MPL/2.0/.
+
+The full license is also included as LICENSES/MPL-2.0.txt. Preserve applicable
+notices and recipients' rights in these covered files. No incompatible-secondary-
+license notice or other additional restrictions are imposed here.
+
+Local AI-assisted changes, curated 2026-11-23:
+- In the Midas fishing bonus table, remove the totem and enchanted golden apple.
+- In the Hero fishing bonus table, remove the totem. Retain all other fields,
+  entries, rolls, quantities, functions and weights in both tables.
+- In the English language override, retain only the two user-approved Eel
+  corrections; seven old policy/roadmap annotations are omitted so installed
+  Tide supplies its defaults. No future danger-qualified bonus text is active.
+
+The covered JSON files in each pack are the actual preferred editable source,
+not compiled/obfuscated files. The matching
+monocreate-aeronautica-tide-compat-1.0.0-source.zip contains both packs' preferred inputs,
+this notice, file-license mapping, full licenses and local build/test instructions.
+Offer that matching source alongside both pack downloads from the same release
+page when publication is explicitly approved. Do not substitute a moving upstream
+link for the modified source; do not impose extra restrictions on that source.
+
+Independent local packaging/test code, metadata and the recipe/empty-tag stubs
+use the separate local MIT notice in LICENSE. MPL scope does not automatically
+extend to unrelated independent files or the entire modpack. We do not redistribute
+or modify Tide's binary here; its own license remains applicable independently.
+The historical generator containing copied prose is not part of this source set;
+text now lives in the separately licensed editable JSON, not in the MIT Python.
+
+This is an unofficial, uninstalled stage, not an upstream-endorsed release or
+blanket legal clearance. No original mod JAR, raw source backup, artwork, audio,
+planning document, option file or world is included. See RELEASE-NOTES.md for
+scope, migration cautions and required live tests. No installation or publication
+has been performed. Maintainer/AI publication on the owner's behalf requires
+explicit approval under the project workflow. That workflow is not an extra
+license condition and does not restrict downstream MPL-2.0 or MIT rights.

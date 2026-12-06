@@ -1,0 +1,15 @@
+{
+  "authorship": "Original local Materie packaging/text with AI assistance",
+  "canonical_stem": "monocreate-aeronautica-create-food-compat-1.0.0",
+  "canonical_title": "MonoCreate Aeronautica Create Food Compat",
+  "date": "2026-11-30",
+  "installed": false,
+  "license_scope": "Existing COPYING GPL-3.0-only",
+  "parent_archives": {
+    "monocreate-create-food-compat-1.0.0-source.zip": "8096306d67c366e86cadc09d5294e0b35ccf8c64219ce5fcb5f42efb583e9659",
+    "monocreate-create-food-compat-1.0.0.zip": "f6b2204900cf26d5e930d5bb22ea92fe65055b644089dbfe39c21632c2677bd9"
+  },
+  "published": false,
+  "runtime_acceptance": "NOT TESTED ON THESE BYTES",
+  "scope": "Packaging/display/source curation only; not a gameplay or dependency change"
+}

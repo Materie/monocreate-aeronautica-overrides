@@ -1,0 +1,15 @@
+{
+  "authorship": "Original local Materie packaging/text with AI assistance",
+  "canonical_stem": "monocreate-aeronautica-recipe-raid-controls-1.0.0",
+  "canonical_title": "MonoCreate Aeronautica Recipe and Raid Controls",
+  "date": "2026-11-30",
+  "installed": false,
+  "license_scope": "Existing local LICENSE scope; retained file-specific upstream notices control",
+  "parent_archives": {
+    "monocreate-recipe-raid-controls-1.0.0-source.zip": "e3e3c53e3aaf9381ee6a53399c076d32dcc31759fb26a31df5bfc50c543ed639",
+    "monocreate-recipe-raid-controls-1.0.0.zip": "884dc6e50b776536eae4daa7afe154b94afca03e65375cb7970a6a518de63888"
+  },
+  "published": false,
+  "runtime_acceptance": "NOT TESTED ON THESE BYTES",
+  "scope": "Packaging/display/source curation only; not a gameplay or dependency change"
+}

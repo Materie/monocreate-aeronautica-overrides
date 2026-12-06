@@ -1,0 +1,16 @@
+{
+  "authorship": "Original local Materie packaging/text with AI assistance",
+  "canonical_stem": "monocreate-aeronautica-tide-compat-1.0.0",
+  "canonical_title": "MonoCreate Aeronautica Tide Compat",
+  "date": "2026-11-30",
+  "installed": false,
+  "license_scope": "Existing local LICENSE scope; retained file-specific upstream notices control",
+  "parent_archives": {
+    "monocreate-tide-compat-1.0.0-source.zip": "1a46fe099342b1eab85e5294189b95ca0af71fda2af218a56bdad487e19965fd",
+    "monocreate-tide-gates-1.0.0.zip": "7a7e5c1fb592680d8c7abedb8e1b9a2685a5fbc65babaacddf541499da1873ab",
+    "monocreate-tide-notes-1.0.0.zip": "5158986e34f92a8f2ee320f7ead0e6bc890854fefdd9fedc60618e4055427f84"
+  },
+  "published": false,
+  "runtime_acceptance": "NOT TESTED ON THESE BYTES",
+  "scope": "Packaging/display/source curation only; not a gameplay or dependency change"
+}
